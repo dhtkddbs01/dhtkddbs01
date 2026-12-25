@@ -210,14 +210,14 @@
       "mon": 19
     },
     "dhtkddbs01/trading-bot": {
-      "exp": 16600,
+      "exp": 17150,
       "caught": true,
       "species": 574,
       "stars": 0,
-      "commits": 34,
-      "lastCommit": "2026-12-22T13:43:04Z",
+      "commits": 35,
+      "lastCommit": "2026-12-24T13:42:18Z",
       "description": "트레이딩 봇 (홈 서버)",
-      "merges": 27,
+      "merges": 28,
       "alive": true,
       "level": 27,
       "mon": 574
@@ -336,9 +336,9 @@
     }
   },
   "trainer": {
-    "grassExp": 7350
+    "grassExp": 7450
   },
-  "updatedAt": "2026-12-24",
+  "updatedAt": "2026-12-25",
   "exp": {
     "commitOwn": 250,
     "commitExternal": 600,
